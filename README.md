@@ -2,7 +2,7 @@
 
 # 👋 Halo, Saya Irwan!
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F7B500&center=true&vCenter=true&width=620&lines=Operations+Shift+Lead+%F0%9F%93%A6;Web+Developer+%26+Automation+Specialist+%F0%9F%92%BB;Gua+bikin+tools+yang+beneran+kepake+di+lantai+gudang+%E2%9A%99%EF%B8%8F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F7B500&center=true&vCenter=true&width=620&lines=Operations+Shift+Lead+%F0%9F%93%A6;Web+Developer+%26+Automation+Specialist+%F0%9F%92%BB;Gua+bikin+tools+yang+beneran+kepake+di+lantai+gudangg+%E2%9A%99%EF%B8%8F)](https://git.io/typing-svg)
 
 **Irwan Khoirul Faiz** · Palangka Raya, Kalimantan Tengah 🇮🇩
 
